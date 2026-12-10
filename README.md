@@ -2,7 +2,7 @@
   <img src="mr-robot-fsociety.gif" alt="Gif" widht="300" height="500">
 </p>
 
-# Selam ben [ k3panic ] 🖐️
+# Selam ben [ kp3nic ] 🖐️
 Selam, ben kp3nic. 2024 yılından beri siber güvenlik alanına ilgi duyuyorum. Burada genel olarak CVE, Nmap NSE scriptleri ve Metasploit modülleri paylaşılacak fakat sıfırdan araçlar da geliştirebilirim
 ancak bu motivasyon ve boş zamanıma kalan bir şey.
 
